@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4e5c9">
+  <title>El regreso de la Reina Isabel · Teatro y música en vivo</title>
+  <meta name="description" content="Una obra musical de Luis Castro Labarca con Loreto Donoso, inspirada en La Reina Isabel cantaba rancheras, de Hernán Rivera Letelier. Conoce la obra, escucha su música y revisa las funciones.">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El regreso de la Reina Isabel">
+  <meta property="og:description" content="La pampa salitrera vuelve a cantar. Teatro y música en vivo, en una obra de Luis Castro Labarca inspirada en la novela de Hernán Rivera Letelier.">
+  <meta property="og:image" content="media/arte/afiche.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Afiche de El regreso de la Reina Isabel">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Play",
+    "name": "El regreso de la Reina Isabel",
+    "inLanguage": "es-CL",
+    "genre": "Teatro musical",
+    "creator": { "@type": "Person", "name": "Luis Castro Labarca" },
+    "contributor": { "@type": "Person", "name": "Loreto Donoso Maldonado" },
+    "isBasedOn": {
+      "@type": "Book",
+      "name": "La Reina Isabel cantaba rancheras",
+      "author": { "@type": "Person", "name": "Hernán Rivera Letelier" },
+      "datePublished": "1994"
+    },
+    "sameAs": "https://www.instagram.com/reinaisabel.elregreso/"
+  }
+  </script>
+  <link rel="icon" href="media/arte/corona.svg" type="image/svg+xml">
+  <link rel="preload" href="media/arte/reina.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="escena.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#obra">Saltar a la obra</a>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="simbolos">
+    <defs>
+      <clipPath id="manton" clipPathUnits="objectBoundingBox">
+        <path d="M0 0H1V1H.011L.014 .977Q.03 .931 .016 .884L.015 .867Q.011 .835 .018 .804C.019 .779 .01 .747 .018 .717Q.021 .683 .036 .66L.038 .648 .054 .625L0 .59Z"/>
+      </clipPath>
+    </defs>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 5h20v4a3 3 0 0 0 0 6v4H2v-4a3 3 0 0 0 0-6zM15.5 5v2.4m0 3.4v2.4m0 3.4V19"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6.5 3.45a.8.8 0 0 1 1.2-.7l14 8.55a.83.83 0 0 1 0 1.4l-14 8.55a.8.8 0 0 1-1.2-.7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zm9 0h5v18h-5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M22 12H2l8 8M2 12l8-8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M2 12h20l-8 8m8-8-8-8"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M4 20 20 4H6m14 0v14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 22V2L4 10m8-8 8 8"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 2v20l-8-8m8 8 8-8"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.45" cy="6.65" r="1.15" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zm13-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9zm13 0 6 6m0-6-6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 0 2.92 8.33 8.51.07-6.97 5.46 2.57 8.07L12 17 4.97 21.93l2.57-8.07L.57 8.4l8.51-.07z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M2 8h9a2.8 2.8 0 1 0-2.8-2.8M2 12h17a2.7 2.7 0 1 0-2.7-2.7M4 16h9a2.8 2.8 0 1 1-2.8 2.8"/></symbol>
+    <symbol id="i-still" viewBox="0 0 24 24"><path d="M2 8h5m4.2 0a2.8 2.8 0 1 0-3-2.8M2 12h9m4 0h4a2.7 2.7 0 1 0-2.7-2.7M4 16h9a2.8 2.8 0 1 1-2.8 2.8M3 2l18 20"/></symbol>
+    <symbol id="i-decor" viewBox="0 0 105 22">
+      <path fill="currentColor" stroke="none" d="M1 11 72 9.8l7.5 1.2L72 12.2zM45 6c9-3 16-.8 26 1-10-.7-16-1-26-1zm0 10c8 0 16 0 26-1-10 2-17 4-26 1zm45-15 2.7 7.2 8 .5-6 4.7 1.9 7.5-6.6-4.2-6.5 4.2 1.8-7.5-6-4.7 8-.5z"/>
+    </symbol>
+  </svg>
+  <header class="cabecera" id="cabecera">
+    <div class="barra">
+      <a class="marca" href="#inicio" aria-label="El regreso de la Reina Isabel, inicio">
+        <img src="media/arte/corona.svg" width="48" height="36" alt="">
+        <span>Reina Isabel</span>
+      </a>
+      <nav class="navegacion" id="enlaces" aria-label="Principal">
+        <a href="#obra">La obra</a>
+        <a href="#musica">Música</a>
+        <a href="#elenco">Elenco</a>
+        <a href="#galeria">Galería</a>
+        <a href="#mecenazgo">Mecenazgo</a>
+      </nav>
+      <a class="boleto" href="#funciones">
+        <svg class="icono" aria-hidden="true"><use href="#i-ticket"/></svg>
+        <span>Funciones</span>
+      </a>
+      <button type="button" class="menu-boton" aria-controls="enlaces" aria-expanded="false" aria-label="Abrir menú">
+        <svg class="icono" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <div class="filete" aria-hidden="true"><i></i></div>
+    </div>
+  </header>
+  <main>
+    <section class="portada" id="inicio" aria-labelledby="titulo">
+      <div class="escenario" aria-hidden="true">
+        <div class="aureola"><div class="rayos"></div><img src="media/arte/sol.svg" class="sol" alt=""></div>
+        <div class="norte"><img class="pampa" src="media/arte/pampa.webp" width="2022" height="778" fetchpriority="high" alt=""></div>
+        <div class="retrato">
+          <img class="reina" src="media/arte/reina.webp" width="1122" height="1402" alt="" fetchpriority="high">
+        </div>
+        <canvas class="viento" id="viento"></canvas>
+      </div>
+      <div class="cartel">
+        <h1 id="titulo">
+          <span class="regreso">
+            <svg aria-hidden="true"><use href="#i-decor"/></svg>
+            <span>El regreso de la</span>
+            <svg aria-hidden="true"><use href="#i-decor"/></svg>
+          </span>
+          <img class="letras" src="media/arte/titulo.svg" width="624" height="310" alt="Reina Isabel">
+        </h1>
+        <div class="autoria">
+          <p>Una obra musical de <strong>Luis Castro Labarca</strong></p>
+          <p>Inspirada en la novela de Hernán Rivera Letelier</p>
+        </div>
+        <div class="acciones">
+          <a class="boton ver-trailer" href="media/video/avance.mp4" data-video>
+            <svg class="icono" aria-hidden="true"><use href="#i-play"/></svg>
+            Ver tráiler
+          </a>
+          <a class="boton boton-tinta" href="#musica" data-tocar>
+            <span class="ondas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span data-texto>Escuchar música</span>
+          </a>
+        </div>
+      </div>
+      <button type="button" class="movimiento" aria-label="Pausar animaciones" title="Pausar animaciones" hidden>
+        <svg class="icono" aria-hidden="true"><use href="#i-wind"/></svg>
+        <span>Pausar animaciones</span>
+      </button>
+    </section>
+    <section class="seccion obra noche" id="obra" aria-labelledby="t-obra">
+      <div class="interior pliego">
+        <div class="fotos-obra" data-entrada>
+          <button type="button" class="copia foto-velo" data-foto="8" aria-label="Ampliar fotografía de la danza del velo">
+            <img class="foto" src="media/fotos/8.webp" alt="Loreto Donoso levanta un velo negro bajo la luz del escenario." width="1067" height="1600" loading="lazy">
+          </button>
+          <button type="button" class="copia foto-duo" data-foto="1" aria-label="Ampliar fotografía del Poeta y la Reina">
+            <img class="foto" src="media/miniaturas/1.webp" alt="La Reina abre los brazos frente al Poeta Mesana." width="413" height="620" loading="lazy">
+          </button>
+          <svg class="timbre" viewBox="0 0 150 150" aria-hidden="true">
+            <defs><path id="circulo" d="M75 75m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs>
+            <circle cx="75" cy="75" r="71" stroke-width="2"/>
+            <circle cx="75" cy="75" r="67" stroke-width=".8"/>
+            <circle cx="75" cy="75" r="46" stroke-width="1.4"/>
+            <text><textPath href="#circulo" textLength="326.72">PAMPA SALITRERA ★ NORTE DE CHILE ★ </textPath></text>
+            <path d="M35 94 54 84l21 4 24-7 15 5M39 99l29-8 22 3 17-5M50 106l26-7 22 4M58 110l20-5 16 3M76 79V48h6v32m-24-1V61l10-4 9 4m5 0 13 3v11L57 80l-5 4m8-19v14m5-15v14m5-16v16m16-15v13m4-11v10M77 43c12-1 13-10 24-4M81 44c7-2 10-6 15-4"/>
+          </svg>
+        </div>
+        <div class="columna" data-entrada>
+          <p class="rubrica">La obra</p>
+          <h2 id="t-obra">La pampa se queda<br>sin <em>su Reina.</em></h2>
+          <p>En una oficina salitrera del norte de Chile, la noticia corre de boca en boca. Ha muerto la Reina Isabel, la mujer que cantaba rancheras. En su velorio, cada cual tiene una historia que contar.</p>
+          <p>El Poeta Mesana vuelve a nombrarla y, entre guitarras y acordeón, la Reina regresa al escenario. Loreto Donoso y Luis Castro dan vida al mundo de <cite>La Reina Isabel cantaba rancheras</cite>, la novela de Hernán Rivera Letelier.</p>
+          <button type="button" class="enlace" data-programa>Leer el programa <svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion musica" id="musica" aria-labelledby="t-musica">
+      <div class="interior pliego">
+        <div class="columna" data-entrada>
+          <p class="rubrica">La música</p>
+          <h2 id="t-musica">Rancheras<br> <em>y algo más.</em></h2>
+          <p>Una guitarra anuncia el cierre de la salitrera al ritmo de un foxtrot. En el estreno, once canciones originales de Luis Castro Labarca llevaron a escena las historias de la pampa entre rancheras, corridos, boleros y cumbias.</p>
+          <div class="reproductor" id="reproductor" role="group" aria-label="Reproductor de música">
+            <button class="reproducir" type="button" data-tocar aria-label="Reproducir música">
+              <svg class="icono" aria-hidden="true"><use href="#i-play"/></svg>
+            </button>
+            <div class="pista">
+              <div class="datos-pista">
+                <span>Extracto de la obra</span>
+                <span class="reloj"><span data-tiempo>0:00</span> / <span data-duracion>2:11</span></span>
+              </div>
+              <div class="surco">
+                <div class="onda" aria-hidden="true"></div>
+                <input type="range" id="avance" aria-label="Posición de la canción" value="0" min="0" max="131" step=".1" aria-valuetext="0:00 de 2:11">
+              </div>
+            </div>
+            <button type="button" class="silencio" aria-label="Silenciar música"><svg class="icono" aria-hidden="true"><use href="#i-sound"/></svg></button>
+          </div>
+          <audio controls preload="none" id="audio" src="media/sonido/la-salitrera.mp3" aria-label="Música de Luis Castro Labarca"></audio>
+          <div class="documentos enlaces-musica">
+            <a href="media/video/avance.mp4" class="enlace" data-video>Ver el tráiler <svg class="icono" aria-hidden="true"><use href="#i-play"/></svg></a>
+            <button type="button" class="enlace" data-letra aria-haspopup="dialog" hidden>Seguir la letra <svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <div class="album" data-entrada>
+          <div class="vinilo" aria-hidden="true">
+            <div class="galleta">
+              <img src="media/arte/corona.svg" alt="" width="46" height="35" loading="lazy">
+              <span>Reina Isabel</span>
+              <i></i>
+              <small>Luis Castro Labarca</small>
+            </div>
+          </div>
+          <button type="button" data-tocar class="caratula" aria-label="Reproducir música">
+            <img class="foto" src="media/fotos/18.webp" alt="Afiche de la obra con Loreto Donoso, Luis Castro y un telón de terciopelo rojo." width="1500" height="1500" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion elenco" id="elenco" aria-labelledby="t-elenco">
+      <div class="interior">
+        <div class="centrado" data-entrada>
+          <p class="rubrica">Elenco y equipo</p>
+          <h2 id="t-elenco">La Reina y <em>el Poeta</em></h2>
+        </div>
+        <div class="protagonistas">
+          <article data-entrada>
+            <button type="button" class="retrato-elenco" data-foto="12" aria-label="Ampliar retrato de Loreto Donoso">
+              <img class="foto" src="media/fotos/12.webp" alt="Loreto Donoso sobre el escenario, con claveles rojos en el pelo." width="1067" height="1600" loading="lazy">
+            </button>
+            <div>
+              <p class="papel">La Reina Isabel</p>
+              <h3>Loreto Donoso<br>Maldonado</h3>
+              <p>Actuación y dramaturgia</p>
+            </div>
+          </article>
+          <article data-entrada>
+            <button type="button" class="retrato-elenco" data-foto="5" aria-label="Ampliar retrato de Luis Castro">
+              <img class="foto" src="media/fotos/5.webp" alt="Luis Castro canta al micrófono y toca la guitarra." width="1200" height="1600" loading="lazy">
+            </button>
+            <div>
+              <p class="papel">El Poeta Mesana</p>
+              <h3>Luis Castro<br>Labarca</h3>
+              <p>Creación, música, voz y guitarra</p>
+            </div>
+          </article>
+        </div>
+        <div class="creditos" data-entrada>
+          <details name="equipo" open>
+            <summary>Equipo artístico <span>20 nov 2026</span></summary>
+            <dl>
+              <div><dt>Dirección musical</dt><dd>Carlos Arena</dd></div>
+              <div><dt>Batería</dt><dd>Diego Vargas</dd></div>
+              <div><dt>Guitarra</dt><dd>Nelson Rivero</dd></div>
+              <div><dt>Acordeón</dt><dd>Hernán Molinari</dd></div>
+              <div><dt>Producción ejecutiva</dt><dd>Camila Castro</dd></div>
+              <div><dt>Producción general</dt><dd>Andrea Díaz</dd></div>
+            </dl>
+          </details>
+          <details name="equipo">
+            <summary>Equipo del estreno <span>13 sep 2025</span></summary>
+            <dl>
+              <div><dt>Dirección musical, guitarra, piano y acordeón</dt><dd>Álvaro Yun-Kan Paillacar</dd></div>
+              <div><dt>Percusión</dt><dd>Abel Yun-Kan Paillacar</dd></div>
+              <div><dt>Guitarra</dt><dd>Nelson Riveros Vargas</dd></div>
+              <div><dt>Bajo</dt><dd>Sebastián «Mono» Villavicencio Carvajal</dd></div>
+              <div><dt>Voz y guitarra</dt><dd>Luis Castro Labarca</dd></div>
+              <div><dt>Producción</dt><dd>Andrea Díaz Maldonado</dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion galeria noche" id="galeria" aria-labelledby="t-galeria">
+      <div class="interior fila-galeria" data-entrada>
+        <div>
+          <p class="rubrica">Galería</p>
+          <h2 id="t-galeria">En <em>escena</em></h2>
+        </div>
+        <div class="controles">
+          <span class="numeracion"><b id="actual">01</b> / 21</span>
+          <button type="button" class="redondo" data-dir="-1" aria-controls="carrete" aria-label="Fotografía anterior"><svg class="icono" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" class="redondo" data-dir="1" aria-controls="carrete" aria-label="Fotografía siguiente"><svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="carrete" id="carrete" role="group" aria-label="Fotografías y afiches">
+        <a class="fotograma" data-foto="14" data-titulo="El baile del pañuelo" href="media/fotos/14.webp" aria-label="Ampliar imagen 1 de 21, El baile del pañuelo">
+          <img class="foto" src="media/miniaturas/14.webp" loading="lazy" alt="La Reina Isabel, sentada en una silla de madera, abre los brazos con un pañuelo blanco.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="5" data-titulo="La voz del Poeta" href="media/fotos/5.webp" aria-label="Ampliar imagen 2 de 21, La voz del Poeta">
+          <img class="foto" src="media/miniaturas/5.webp" loading="lazy" alt="Luis Castro canta con su guitarra de caja clara.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="10" data-titulo="Una flor entre las luces" href="media/fotos/10.webp" aria-label="Ampliar imagen 3 de 21, Una flor entre las luces">
+          <img class="foto" src="media/miniaturas/10.webp" loading="lazy" alt="Loreto Donoso levanta una flor blanca, con los ojos cerrados.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="2" data-titulo="Dos miradas de la banda" href="media/fotos/2.webp" aria-label="Ampliar imagen 4 de 21, Dos miradas de la banda">
+          <img class="foto" src="media/miniaturas/2.webp" loading="lazy" alt="Díptico con la batería en primer plano y Luis Castro frente al micrófono.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="3" data-titulo="Bajo el velo" href="media/fotos/3.webp" aria-label="Ampliar imagen 5 de 21, Bajo el velo">
+          <img class="foto" src="media/miniaturas/3.webp" loading="lazy" alt="La Reina, a contraluz, se cubre la cara con un velo negro.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="1" data-titulo="El Poeta y la Reina" href="media/fotos/1.webp" aria-label="Ampliar imagen 6 de 21, El Poeta y la Reina">
+          <img class="foto" src="media/miniaturas/1.webp" loading="lazy" alt="El Poeta canta detrás de la Reina vestida de rojo.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="15" data-titulo="Guitarra y acordeón" href="media/fotos/15.webp" aria-label="Ampliar imagen 7 de 21, Guitarra y acordeón">
+          <img class="foto" src="media/miniaturas/15.webp" loading="lazy" alt="El cantor sonríe y un acordeonista toca con sombrero negro.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="6" data-titulo="La mirada de la Reina" href="media/fotos/6.webp" aria-label="Ampliar imagen 8 de 21, La mirada de la Reina">
+          <img class="foto" src="media/miniaturas/6.webp" loading="lazy" alt="Loreto Donoso se inclina hacia el público junto al micrófono.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="7" data-titulo="Las cuerdas" href="media/fotos/7.webp" aria-label="Ampliar imagen 9 de 21, Las cuerdas">
+          <img class="foto" src="media/miniaturas/7.webp" loading="lazy" alt="Dos fotografías de los guitarristas, con un detalle de las manos sobre las cuerdas.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="8" data-titulo="La danza del velo" href="media/fotos/8.webp" aria-label="Ampliar imagen 10 de 21, La danza del velo">
+          <img class="foto" src="media/miniaturas/8.webp" loading="lazy" alt="Loreto Donoso despliega el velo negro con los brazos en alto.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="9" data-titulo="Del libro a las tablas" href="media/fotos/9.webp" aria-label="Ampliar imagen 11 de 21, Del libro a las tablas">
+          <img class="foto" src="media/miniaturas/9.webp" loading="lazy" alt="Hojas de un libro sobre el escenario y la Reina de espaldas, con los brazos levantados.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="12" data-titulo="La Reina Isabel" href="media/fotos/12.webp" aria-label="Ampliar imagen 12 de 21, La Reina Isabel">
+          <img class="foto" src="media/miniaturas/12.webp" loading="lazy" alt="La protagonista, con flores en el pelo y una mano en la cintura.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="13" data-titulo="Al ritmo de la pampa" href="media/fotos/13.webp" aria-label="Ampliar imagen 13 de 21, Al ritmo de la pampa">
+          <img class="foto" src="media/miniaturas/13.webp" loading="lazy" alt="El baterista toca junto al guitarrista y el cantor.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="11" data-titulo="Una sonrisa junto a la batería" href="media/fotos/11.webp" aria-label="Ampliar imagen 14 de 21, Una sonrisa junto a la batería">
+          <img class="foto" src="media/miniaturas/11.webp" loading="lazy" alt="El baterista y la actriz en dos momentos de la función.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="16" data-titulo="Encuentro con Hernán Rivera Letelier" href="media/fotos/16.webp" aria-label="Ampliar imagen 15 de 21, Encuentro con Hernán Rivera Letelier">
+          <img class="foto" src="media/miniaturas/16.webp" loading="lazy" alt="Loreto Donoso y Luis Castro con el escritor en la firma de libros.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="18" data-titulo="Afiche de la obra" href="media/fotos/18.webp" aria-label="Ampliar imagen 16 de 21, Afiche de la obra">
+          <img class="foto" src="media/miniaturas/18.webp" loading="lazy" alt="El regreso de la Reina Isabel, con los dos protagonistas frente a un telón rojo.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="17" data-titulo="Afiche del encuentro · Ocre" href="media/fotos/17.webp" aria-label="Ampliar imagen 17 de 21, Afiche del encuentro · Ocre">
+          <img class="foto" src="media/miniaturas/17.webp" loading="lazy" alt="La Reina de perfil, con el brazo en alto. Función del 20 de noviembre en La Barrica Celta.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="19" data-titulo="Afiche del encuentro · Violeta" href="media/fotos/19.webp" aria-label="Ampliar imagen 18 de 21, Afiche del encuentro · Violeta">
+          <img class="foto" src="media/miniaturas/19.webp" loading="lazy" alt="La Reina bajo el velo. Función con Hernán Rivera Letelier del 20 de noviembre.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="20" data-titulo="Afiche del encuentro · Rojo" href="media/fotos/20.webp" aria-label="Ampliar imagen 19 de 21, Afiche del encuentro · Rojo">
+          <img class="foto" src="media/miniaturas/20.webp" loading="lazy" alt="El Poeta canta ante la Reina de espaldas. Función del 20 de noviembre.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="21" data-titulo="Un abrazo en escena" href="media/fotos/21.webp" aria-label="Ampliar imagen 20 de 21, Un abrazo en escena">
+          <img class="foto" src="media/miniaturas/21.webp" loading="lazy" alt="La Reina de rojo apoya la cabeza en el hombro del Poeta.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+        <a class="fotograma" data-foto="4" data-titulo="Entre canción y canción" href="media/fotos/4.webp" aria-label="Ampliar imagen 21 de 21, Entre canción y canción">
+          <img class="foto" src="media/miniaturas/4.webp" loading="lazy" alt="El cantor con su guitarra y la Reina sentada junto a la banda.">
+          <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg>
+        </a>
+      </div>
+      <div class="interior pie-galeria">
+        <p id="leyenda">El baile del pañuelo</p>
+        <button class="enlace" type="button" data-ampliar>Ampliar imagen <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg></button>
+      </div>
+    </section>
+
+    <section class="seccion funciones" id="funciones" aria-labelledby="t-funciones">
+      <div class="interior">
+        <div class="centrado" data-entrada>
+          <p class="rubrica">Funciones</p>
+          <h2 id="t-funciones">La <em>cartelera</em></h2>
+          <p>Las próximas fechas se anunciarán por Instagram.</p>
+          <a class="enlace instagram" href="https://www.instagram.com/reinaisabel.elregreso/" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#i-instagram"/></svg> @reinaisabel.elregreso <svg class="icono" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="archivo">
+          <h3>Funciones anteriores</h3>
+          <article class="funcion" data-entrada>
+            <time datetime="2026-11-20"><b>20</b> Nov 2026</time>
+            <button type="button" class="registro" data-foto="16" aria-label="Ampliar fotografía del encuentro con Hernán Rivera Letelier">
+              <img class="foto" src="media/miniaturas/16.webp" width="931" height="620" alt="Loreto Donoso, Hernán Rivera Letelier y Luis Castro en la firma de libros." loading="lazy">
+            </button>
+            <div class="resena">
+              <h4>Una noche con el autor</h4>
+              <p>Teatro La Barrica Celta · La Florida</p>
+              <p>Al caer el telón, Hernán Rivera Letelier conversó con el público, compartió un brindis y firmó ejemplares de su novela.</p>
+              <div class="documentos">
+                <a class="enlace" href="https://radiosanjoaquin.cl/el-regreso-de-la-reina-isabel-teatro-y-musica-inspirados-en-la-novela-de-hernan-rivera-letelier/" target="_blank" rel="noopener noreferrer">Leer crónica <svg class="icono" aria-hidden="true"><use href="#i-out"/></svg></a>
+                <button class="enlace" type="button" data-foto="17">Ver afiche <svg class="icono" aria-hidden="true"><use href="#i-expand"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="funcion" data-entrada>
+            <time datetime="2025-09-13"><b>13</b> Sep 2025</time>
+            <button type="button" class="registro" data-foto="21" aria-label="Ampliar fotografía del dúo">
+              <img class="foto" src="media/miniaturas/21.webp" width="359" height="620" alt="La Reina abraza al Poeta, vestidos de rojo y ocre." loading="lazy">
+            </button>
+            <div class="resena">
+              <h4>Estreno en Santiago</h4>
+              <p>Teatro La Barrica Celta · La Florida</p>
+              <p>Tras dos años y medio de investigación musical y teatral, la historia de la Reina Isabel llegó por primera vez a este escenario.</p>
+              <a class="enlace" href="https://radiosanjoaquin.cl/la-reina-isabel-regresa-en-una-obra-que-une-rancheras-teatro-y-literatura-chilena/" target="_blank" rel="noopener noreferrer">Leer en Radio San Joaquín <svg class="icono" aria-hidden="true"><use href="#i-out"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="apoyo" id="mecenazgo" aria-labelledby="t-apoyo">
+      <div class="paisaje" aria-hidden="true"><img src="media/arte/oficina.webp" width="1983" height="793" alt="" loading="lazy"></div>
+      <div class="centrado" data-entrada>
+        <p class="rubrica">Mecenazgo</p>
+        <h2 id="t-apoyo">Que la Reina<br> <em>siga cantando.</em></h2>
+        <p>Esta producción independiente vive del apoyo de su público. Para colaborar o llevar la obra a tu ciudad, escríbenos por Instagram.</p>
+        <div class="acciones">
+          <a class="boton" href="https://www.instagram.com/reinaisabel.elregreso/" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#i-instagram"/></svg> Contactar</a>
+          <a id="patreon" class="boton boton-tinta" role="link" aria-disabled="true">
+            <svg class="icono" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.7 9.2c0-4.8-3.6-7.4-9.1-7.4C5.8 1.8 2.4 6 2.4 12.6c0 5 1.4 9.6 4.5 9.6 3.3 0 3.8-5 6.1-6.4 2.9-1.7 8.7-.9 8.7-6.6Z"/></svg>
+            <span>Patreon <small>Próximamente</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie noche">
+    <div class="interior">
+      <a class="marca" href="#inicio"><img src="media/arte/corona.svg" width="48" height="36" alt="" loading="lazy"><span>Reina Isabel</span></a>
+      <p>© 2026 El regreso de la Reina Isabel</p>
+      <button class="enlace" type="button" data-programa>Programa y fuentes</button>
+      <a class="redondo" href="#inicio" aria-label="Volver al inicio"><svg class="icono" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+
+  <aside class="mini" hidden aria-label="Controles de música">
+    <button data-tocar class="mini-play" type="button" aria-label="Pausar música">
+      <svg class="icono" aria-hidden="true"><use href="#i-pause"/></svg>
+    </button>
+    <a href="#musica" aria-label="Ir al reproductor">
+      <span class="ondas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span data-tiempo>0:00</span>
+    </a>
+    <button type="button" class="mini-cerrar" aria-label="Detener música y cerrar"><svg class="icono" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div aria-hidden="true"></div>
+  </aside>
+  <p class="aviso" hidden role="status"></p>
+
+  <dialog class="programa cancionero" id="letra" aria-labelledby="t-letra">
+    <div class="barra-visor">
+      <h2 id="t-letra">Cancionero</h2>
+      <button class="redondo" type="button" aria-label="Cerrar cancionero" data-cerrar autofocus><svg class="icono" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="versos" role="group" aria-label="Selecciona un verso para escucharlo"></div>
+    <div class="pie-letra">
+      <button class="reproducir" type="button" data-tocar aria-label="Reproducir música">
+        <svg class="icono" aria-hidden="true"><use href="#i-play"/></svg>
+      </button>
+      <div class="reloj"><span data-tiempo>0:00</span> / <span data-duracion>2:11</span></div>
+      <button type="button" class="enlace" data-seguir>Ir al verso <svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
+  </dialog>
+
+  <dialog class="visor pelicula" id="trailer" aria-labelledby="t-trailer">
+    <div class="marco-video">
+      <div class="barra-visor">
+        <h2 id="t-trailer">Tráiler <span>· 2:11</span></h2>
+        <button class="redondo" type="button" aria-label="Cerrar tráiler" data-cerrar autofocus><svg class="icono" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <video playsinline controls preload="none" width="576" height="1024" poster="media/video/miniatura.webp" aria-label="Resumen de la presentación">
+        <source src="media/video/avance.mp4" type="video/mp4">
+        <track kind="captions" src="data:text/vtt;charset=utf-8,WEBVTT%0A%0A00%3A00%3A00.000%20--%3E%2000%3A00%3A01.730%0A%5BM%C3%BAsica%20de%20acorde%C3%B3n%20y%20cuerdas%5D%0A%0A00%3A00%3A01.730%20--%3E%2000%3A00%3A05.760%0A%E2%99%AA%20All%C3%A1%20en%20el%20pueblo%0Ade%20las%20salitreras%2C%0A%0A00%3A00%3A05.760%20--%3E%2000%3A00%3A10.120%0Ael%20que%20un%20d%C3%ADa%20se%20despert%C3%B3.%20%E2%99%AA%0A%0A00%3A00%3A10.750%20--%3E%2000%3A00%3A13.260%0A%E2%99%AA%20Se%C3%B1ales%20misteriosas%0A%0A00%3A00%3A13.260%20--%3E%2000%3A00%3A17.630%0Ael%20cierre%20anunci%C3%B3.%20%E2%99%AA%0A%0A00%3A00%3A17.680%20--%3E%2000%3A00%3A21.510%0A%E2%99%AA%20Ni%C3%B1os%20con%20sus%20juguetes%0A%0A00%3A00%3A21.510%20--%3E%2000%3A00%3A25.850%0Ade%20lata%20bajo%20el%20sol%2C%0A%0A00%3A00%3A25.950%20--%3E%2000%3A00%3A29.660%0Aindicaban%20raros%20cambios%2C%0A%0A00%3A00%3A29.820%20--%3E%2000%3A00%3A34.530%0Afuturo%20sin%20control.%20%E2%99%AA%0A%0A00%3A00%3A34.550%20--%3E%2000%3A00%3A38.610%0A%E2%99%AA%20Pinturas%20en%20las%20casas%2C%0Acolores%20sin%20raz%C3%B3n%2C%0A%0A00%3A00%3A38.660%20--%3E%2000%3A00%3A42.980%0Ael%20aire%20se%20cargaba%0A%0A00%3A00%3A42.980%20--%3E%2000%3A00%3A45.320%0Ade%20inquietud%20y%20confusi%C3%B3n.%20%E2%99%AA%0A%0A00%3A00%3A45.390%20--%3E%2000%3A00%3A47.750%0A%E2%99%AA%20Avi%C3%B3n%20negro%20en%20el%20cielo%2C%0A%0A00%3A00%3A47.750%20--%3E%2000%3A00%3A51.790%0Aforzoso%20aterrizaje.%0A%0A00%3A00%3A51.810%20--%3E%2000%3A00%3A54.120%0ALa%20Reina%20sab%C3%ADa%0A%0A00%3A00%3A54.120%20--%3E%2000%3A00%3A59.370%0Aque%20este%20era%20el%20triste%20viaje.%20%E2%99%AA%0A%0A00%3A00%3A59.390%20--%3E%2000%3A01%3A00.840%0A%5BInterludio%20de%20acorde%C3%B3n%5D%0A%0A00%3A01%3A00.850%20--%3E%2000%3A01%3A02.050%0A%C2%A1Oh!%20%C2%A1Oh!%0A%0A00%3A01%3A02.120%20--%3E%2000%3A01%3A05.640%0A%5BAcorde%C3%B3n%20y%20percusi%C3%B3n%5D%0A%0A00%3A01%3A05.680%20--%3E%2000%3A01%3A07.250%0AElla%20lo%20sab%C3%ADa.%0A%0A00%3A01%3A08.470%20--%3E%2000%3A01%3A11.750%0ASe%C3%B1ales%20misteriosas.%0A%0A00%3A01%3A11.790%20--%3E%2000%3A01%3A16.350%0A%5BM%C3%BAsica%20instrumental%5D%0A%0A00%3A01%3A16.350%20--%3E%2000%3A01%3A20.450%0A%E2%99%AA%20Pinturas%20en%20las%20casas%2C%0A%0A00%3A01%3A20.450%20--%3E%2000%3A01%3A24.610%0Acolores%20sin%20raz%C3%B3n%2C%0A%0A00%3A01%3A24.610%20--%3E%2000%3A01%3A28.510%0Ael%20aire%20se%20cargaba%0A%0A00%3A01%3A28.510%20--%3E%2000%3A01%3A32.820%0Ade%20inquietud%20y%20confusi%C3%B3n.%20%E2%99%AA%0A%0A00%3A01%3A32.820%20--%3E%2000%3A01%3A37.480%0A%E2%99%AA%20La%20Reina%20Isabel%0Acantaba%20sus%20rancheras%0A%0A00%3A01%3A37.480%20--%3E%2000%3A01%3A41.730%0Amientras%20el%20pueblo%20re%C3%ADa.%0A%0A00%3A01%3A41.730%20--%3E%2000%3A01%3A44.240%0ASe%C3%B1ales%20y%20certezas%2C%0A%0A00%3A01%3A44.240%20--%3E%2000%3A01%3A49.910%0Aera%20el%20cierre%2C%20el%20fin%0Ade%20nuestra%20salitrera.%20%E2%99%AA%0A%0A00%3A01%3A49.910%20--%3E%2000%3A01%3A52.340%0A%E2%99%AA%20Y%20en%20un%20foxtrot%2C%0A%0A00%3A01%3A52.340%20--%3E%2000%3A01%3A56.000%0Aas%C3%AD%20se%20escribi%C3%B3%20el%20cruel%20papel.%20%E2%99%AA%0A%0A00%3A01%3A56.020%20--%3E%2000%3A01%3A58.910%0A%5BRedoble%20de%20bater%C3%ADa%5D%0A%0A00%3A01%3A58.920%20--%3E%2000%3A02%3A01.580%0A%E2%99%AA%20Y%20en%20un%20foxtrot%2C%0A%0A00%3A02%3A01.580%20--%3E%2000%3A02%3A08.080%0Aas%C3%AD%20se%20escribi%C3%B3%20el%20cruel%20papel.%20%E2%99%AA%0A%0A00%3A02%3A08.080%20--%3E%2000%3A02%3A10.820%0A%5BAcorde%20final%5D%0A" srclang="es" label="Español">
+        <a href="media/video/avance.mp4">Abrir el video</a>
+      </video>
+    </div>
+  </dialog>
+
+  <dialog class="visor luz" id="fotografia" aria-labelledby="t-foto">
+    <div class="barra-visor">
+      <h2 id="t-foto">Galería <span class="numeracion" id="cuenta-foto"></span></h2>
+      <button class="redondo" type="button" aria-label="Cerrar fotografía" data-cerrar autofocus><svg class="icono" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <figure>
+      <img class="foto" id="ampliada" alt="">
+      <figcaption aria-live="polite"></figcaption>
+    </figure>
+    <button class="redondo" type="button" aria-label="Anterior" data-dir="-1"><svg class="icono" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <button class="redondo" type="button" aria-label="Siguiente" data-dir="1"><svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <dialog id="programa" class="programa" aria-labelledby="t-programa">
+    <div class="barra-visor">
+      <h2 id="t-programa">Programa de mano</h2>
+      <button class="redondo" type="button" aria-label="Cerrar programa" data-cerrar autofocus><svg class="icono" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <article class="hoja">
+      <img src="media/arte/corona.svg" alt="" width="56" height="42" loading="lazy">
+      <h3>El regreso de la Reina Isabel</h3>
+      <p class="bajada">Teatro y música en vivo · Chile</p>
+      <h4>El mundo de la novela</h4>
+      <p>En <cite>La Reina Isabel cantaba rancheras</cite> (1994), Hernán Rivera Letelier reúne a los habitantes de una oficina salitrera en torno a la muerte de una querida trabajadora sexual. A medida que sus compañeras y los obreros la recuerdan, se hace presente otra despedida, la de todo un pueblo.</p>
+      <h4>De la página al escenario</h4>
+      <p>En 2022, cuando Rivera Letelier recibió el Premio Nacional de Literatura, Luis Castro Labarca se propuso ponerle música a la novela. Durante dos años y medio exploró los ritmos que podían contar la vida de la pampa. Para el estreno compuso once canciones.</p>
+      <p>Loreto Donoso Maldonado escribió la dramaturgia y encarna a la Reina. Luis Castro le da voz al Poeta Mesana. Los acompaña una banda en vivo que pasa del corrido al bolero, de la ranchera a la cumbia y al foxtrot.</p>
+      <h4>El disco</h4>
+      <p>La edición musical de 2025 reúne doce pistas. Entre ellas figuran <cite>Preludio del Desierto</cite>, <cite>Canto de la Reina Isabel</cite>, <cite>Vals del Caliche y la Nostalgia</cite> y <cite>La Huella de la Despedida</cite>.</p>
+      <h4>El Norte Grande</h4>
+      <p>En el desierto de Atacama, la palabra <em>oficina</em> nombraba tanto la planta de elaboración de salitre como el poblado que crecía a su alrededor. En Humberstone y Santa Laura aún se puede recorrer parte de ese paisaje. La pulpería, el teatro y las casas de los pampinos cuentan la vida que había más allá de las faenas.</p>
+      <h4>Funciones y equipo</h4>
+      <p>El montaje se estrenó el 13 de septiembre de 2025 en el Teatro La Barrica Celta, en La Florida. El 20 de noviembre de 2026, el elenco volvió al mismo escenario para una función con el autor de la novela.</p>
+      <a class="enlace" href="#elenco" data-ir>Ver ficha artística <svg class="icono" aria-hidden="true"><use href="#i-right"/></svg></a>
+      <div class="fuentes">
+        <h4>Fuentes y lecturas</h4>
+        <ul>
+          <li><a href="https://radiosanjoaquin.cl/la-reina-isabel-regresa-en-una-obra-que-une-rancheras-teatro-y-literatura-chilena/" target="_blank" rel="noopener noreferrer">Radio San Joaquín · El estreno y la creación musical</a></li>
+          <li><a href="https://radiosanjoaquin.cl/el-regreso-de-la-reina-isabel-teatro-y-musica-inspirados-en-la-novela-de-hernan-rivera-letelier/" target="_blank" rel="noopener noreferrer">Radio San Joaquín · Encuentro con Hernán Rivera Letelier</a></li>
+          <li><a href="https://www.sfgp.gob.cl/patrimonio-mundial-generos-y-territorios/humberstone-y-santa-laura" target="_blank" rel="noopener noreferrer">Servicio Nacional del Patrimonio Cultural · Humberstone y Santa Laura</a></li>
+          <li><a href="https://rose-biddy-3.tiiny.site/" target="_blank" rel="noopener noreferrer">Archivo de la obra · Edición musical</a></li>
+        </ul>
+      </div>
+    </article>
+  </dialog>
+</body>
+</html>

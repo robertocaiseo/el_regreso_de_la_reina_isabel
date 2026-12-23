@@ -1,0 +1,10 @@
+.DS_Store
+.work/
+.vercel/
+.env*
+node_modules/
+public/
+assets/
+*.zip
+vista-previa.jpg
+vista-movil.jpg
